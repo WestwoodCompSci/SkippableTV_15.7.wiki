@@ -36,6 +36,6 @@ When the user registers, this is basically what happens with the data:
 
 A salt is created and hashed with the password using AES, and that is what is stored for the password. The hashing is done useing the key, and only with the key can it be undone.
 
-[data]: http://bytor.atwebpages.com/authentication/diagram.html "the data"
+<img src=" http://bytor.atwebpages.com/authentication/diagram.html "/>
 
 ***
