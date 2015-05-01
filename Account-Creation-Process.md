@@ -32,7 +32,8 @@ This information does not need to be known to create accounts, but I felt like I
 The website has a mySQL database with two tables, one for user registration and authentication, and another for movie information (as of writing this only the former has yet been implemented). The authentication table has columns `email`, `first`, `last`, `salt`, `hash`, `key`, and `data`. The purpose of most of those should be pretty straight forward, especially `email` storing the user's email, and `first` and `last` storing the user's name. `data` will be used to store data about what shows the user has been watching and their settings for them. `salt`, `hash`, and `key`are all for authentication and encryption and will be discussed in detail throughout the rest of this section.
 
 When the user registers, this is basically what happens with the data:
-![](http://bytor.atwebpages.com/authentication/diagram.png)
+
+![](http://imageshack.com/a/img540/9227/GimSLS.png)
 
 A salt is created and hashed with the password using AES, and that is what is stored for the password. The hashing is done useing the key, and only with the key can it be undone.
 
